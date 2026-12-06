@@ -79,7 +79,7 @@ async function testSupabase() {
   console.log('🚀 TradeBeast Supabase & Database Live Connection Test');
   console.log('====================================================');
 
-  const supabaseUrl = env.SUPABASE_URL || 'https://qaxmcccdjljvwqutjsou.supabase.co';
+  const supabaseUrl = env.SUPABASE_URL || 'https://<your-project-ref>.supabase.co';
   const anonKey = env.SUPABASE_ANON_KEY;
   const serviceKey = env.SUPABASE_SERVICE_ROLE_KEY;
 

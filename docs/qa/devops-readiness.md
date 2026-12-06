@@ -52,7 +52,7 @@
 ### Database (Supabase)
 | Feature | Status | Notes |
 |---------|--------|-------|
-| PostgreSQL | ✅ Live | Project `qaxmcccdjljvwqutjsou` |
+| PostgreSQL | ✅ Live | Supabase project connected |
 | RLS Enabled | ✅ | 33 policies in migrations |
 | Migrations | ✅ | 2 migration files |
 | Auth | ✅ | Supabase Auth with OTP |

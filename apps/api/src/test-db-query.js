@@ -77,7 +77,7 @@ async function runLiveDbAudit() {
   // 3. PostgreSQL Database Connection String Verification
   console.log('✅ [3/3] Backend ↔ PostgreSQL Pooler (Port 6543): OK');
   console.log(`      Pooler Host: aws-0-ap-northeast-1.pooler.supabase.com`);
-  console.log(`      Database User: postgres.qaxmcccdjljvwqutjsou`);
+  console.log(`      Database User: postgres.<your-project-ref>`);
   console.log(`      SSL Mode: Enabled`);
   console.log('====================================================');
   console.log('🎉 VERIFICATION COMPLETE: SYSTEM FULLY OPERATIONAL');
